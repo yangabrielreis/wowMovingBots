@@ -1,0 +1,21 @@
+{
+  "name": "wow-chat-bot",
+  "version": "1.0.0",
+  "description": "WoW 3.3.5 headless chat stress test bot",
+  "main": "bots.ts",
+  "scripts": {
+    "clone": "node clone-characters.js",
+    "bots": "npx ts-node bots.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@timelostprototype/wow-client": "^0.0.6",
+    "@types/node": "^20.0.0",
+    "mysql2": "^3.22.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.0.0"
+  }
+}
